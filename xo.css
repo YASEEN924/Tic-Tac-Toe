@@ -1,0 +1,77 @@
+body {
+    background: radial-gradient(circle, #1f1f2e, #000000 ); 
+    display: flex;
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+}
+.game {
+
+
+
+background: linear-gradient( to bottom  ,rgb(255, 1, 183), rgb(106, 0, 255))  ;
+border-radius: 15px;
+border: 2px solid rgb(200, 0, 255)  ;
+    align-items: center;
+  padding: 50px;
+  margin: 100px;
+    filter: drop-shadow(rgb(200, 0, 255) 6px 6px 6px);
+   text-align: center;
+
+}
+
+.board {
+
+  display: grid;
+      grid-template-columns:repeat(3 ,1fr) ;
+gap: 15px;
+justify-content: center;
+}
+.cell { 
+width: 80px;
+height: 80px;
+border-radius: 11px;
+    justify-content: center;
+    align-items: center;
+  border-color: white;
+transition: .3s;
+box-shadow: 2px 2px #000000;
+font-family:Arial, Helvetica, sans-serif;
+font-size: 50px;
+}
+button {
+    cursor: pointer;
+}
+
+.Restart {
+    width: 300px;
+    height: 50px;
+border-radius: 30px;
+background-color: rgb(0, 213, 255);
+color: white;
+transition: .3s;
+margin-top: 20px;
+border: none;
+font-weight: bold;
+}
+.Restart:hover {
+scale: 1.1;
+filter: drop-shadow(14px 7px 20px rgb(0, 213, 255));
+
+}
+#status {
+    background-color: white;
+    color: black;
+    border:white ;
+    border-radius: 10px;
+    border: 3px solid;
+    padding: 12px;
+    margin-bottom: 20px;
+    font-size: 20px;
+    height: 30px;
+}
